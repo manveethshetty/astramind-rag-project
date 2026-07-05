@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Vector DB (regenerated from uploaded docs)
+chroma_db/
+*.sqlite3
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+logs/*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
